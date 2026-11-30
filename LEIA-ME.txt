@@ -1,0 +1,19 @@
+HYRO — VERSÃO 1.1.0
+
+Atualização baseada no projeto HYRO existente. Mantém a estrutura PWA, identidade visual preta/branca/cinza e armazenamento local.
+
+NOVOS RECURSOS
+- Perfil pessoal e dados básicos editáveis.
+- Calendário mensal para planejar treinos e consultar sessões concluídas.
+- Estatísticas avançadas: volume, frequência média, duração, sequência e grupos musculares.
+- Compartilhamento de resumo de treinos pelo menu de compartilhamento do aparelho ou cópia de texto.
+- Calculadora de 1RM estimado, IMC com aviso de interpretação para adolescentes e conversor kg/lb.
+- Biblioteca de exercícios com cartões visuais por grupo muscular e tipo de registro.
+- Área Sobre com crédito de desenvolvedor: Heron Yuri.
+- Exportação/importação de backup para transferência manual de dados entre aparelhos.
+
+IMPORTANTE SOBRE LOGIN E NUVEM
+O aplicativo continua funcionando offline e guarda os dados no navegador/aparelho. Login real e sincronização automática entre dispositivos exigem um serviço de autenticação e banco de dados na nuvem (por exemplo, Supabase ou Firebase), com configuração de projeto e credenciais próprias. Esta versão não simula um login nem envia dados pessoais para um servidor. A transferência de dados entre aparelhos pode ser feita pelo backup JSON nas áreas Perfil ou Configurações.
+
+ATUALIZAÇÃO
+Substitua os arquivos da pasta HYRO no repositório pelo conteúdo desta pasta e publique/atualize o GitHub Pages. O cache do PWA foi atualizado para v3. Antes de atualizar, exporte um backup por segurança.
